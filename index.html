@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset="utf-8">
+        <title>WhiteHats</title>
+        <link rel="icon" href="WhiteHatLogo.png" type="image/png">
+        <link rel="stylesheet" href="styles.css">
+        <style>
+                aside {
+                    background: #232644;
+                    padding: 15px;
+                    border-radius: 10px;
+                    border: 1px solid #fffb0047;
+                }
+
+                aside p:hover, li:hover {
+                    color: #ffe600;
+                }
+
+                .discussions {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 15px;
+                }
+
+                .discussions-header{
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    background: none;
+                }
+
+        </style>
+    </head>
+    <body>
+        <header>
+            <div style="font-weight: bold;"> <img src="WhiteHatLogo.png" height="15" width="15">WhiteHats</div> <!--inline css-->
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">Discussions</a>
+                <a href="#">Tools</a>
+            </nav>
+            
+        </header>
+
+        <main>
+            <aside>
+                <h3>Categories</h3>
+                <p>General</p>
+                <p>Malware</p>
+                <p>Networking</p>
+                
+                <p>Tools</p>
+                <ul>
+                    <li>Wireshark</li>
+                    <li>Metasploit</li>
+                    <li>Burp Suite</li>
+                    <li>Nmap</li>
+                </ul>
+            </aside>
+
+            <section>
+                <header class="discussions-header">
+                    <h3>Discussions</h3>
+
+                    <select>
+                        <option>Trending</option>
+                        <option>New</option>
+                        <option>Most Replies</option>
+                    </select>
+                </header>
+
+                <section class="discussions">
+                    <div class="quest">
+                        <div class="quest-title">How to use VirusTotal?</div>
+                        <div class="quest-user">Posted by user123 - 2h ago</div>
+                        <div class="quest-stats">32 comments - 1.2k views</div>
+                    </div>
+
+                    <div class="quest">
+                        <div class="quest-title">How to use VirusTotal?</div>
+                        <div class="quest-user">Posted by user123 - 2h ago</div>
+                        <div class="quest-stats">32 comments - 1.2k views</div>
+                    </div>
+
+                    <div class="quest">
+                        <div class="quest-title">How to use VirusTotal?</div>
+                        <div class="quest-user">Posted by user123 - 2h ago</div>
+                        <div class="quest-stats">32 comments - 1.2k views</div>
+                    </div>
+                </section>
+            </section> 
+        </main>
+        
+        <footer> 
+                <div>
+                    <h4>About</h4>
+                    <p><a href="#">About Us</a></p>
+                    <p><a href="#">Careers</a></p>
+                    <p><a href="#">Blog</a></p>
+                </div>
+
+                <div>
+                    <h4>Support</h4>
+                    <p><a href="#">FAQ</a></p>
+                    <p><a href="#">Contact</a></p>
+                    <p><a href="#">Help Center</a></p>
+                </div>
+
+                <div>
+                    <h4>Legal</h4>
+                    <p><a href="#">Privacy Policy</a></p>
+                    <p><a href="#">Terms of Service</a></p>
+                    <p><a href="#">Security</a></p>
+                </div>
+
+                <div>
+                    <h4>Follow</h4>
+                    <p><a href="#">Twitter/X</a></p>
+                    <p><a href="#">GitHub</a></p>
+                    <p><a href="#">Discord</a></p>
+                </div>
+        </footer>
+    </body>
+</html>
